@@ -2,3 +2,13 @@
  git status
  git commit -m "added testing files"
  git status
+ git status
+ git add git_commands.txt git status
+ git commit -m"added gits commands"
+ git status
+ git remote add origin https://github.com/AditiVish11/GitHub-F... 
+ git remote -v
+ git push -u origin master
+ git remote set-url origin https://...
+ git remote -v
+ git push origin master
